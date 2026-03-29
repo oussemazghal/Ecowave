@@ -1,0 +1,138 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{float}
+
+\geometry{margin=2.5cm}
+\definecolor{primary}{RGB}{0, 102, 204}
+\definecolor{secondary}{RGB}{0, 153, 76}
+
+\titleformat{\section}{\Large\bfseries\color{primary}}{\thesection.}{1em}{}
+\titleformat{\subsection}{\large\bfseries\color{secondary}}{\thesubsection.}{1em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries}{\thesubsubsection.}{1em}{}
+
+\title{
+    \vspace{-2cm}
+    \textbf{\Huge AquaWatch Tunisia} \\ \vspace{0.5cm}
+    \textbf{\Large System Architecture, Artificial Intelligence and Remote Sensing} \\ \vspace{0.2cm}
+    \large Detailed Technical Document - EcoWave 2024
+}
+\author{AquaWatch Project Team}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+\begin{abstract}
+Facing the global water crisis and the alarming water stress affecting Tunisia, the illegal pumping of groundwater constitutes a major ecological threat. This technical document details the software architecture of the \textbf{AquaWatch Tunisia} platform. The project proposes a hybrid solution combining satellite image processing (Deep Learning), predictive algorithms (Machine Learning), and next-generation conversational agents (RAG via Groq) within a real-time web ecosystem. This documentation covers the processing pipeline end-to-end, from data acquisition to the cartographic visualization interface.
+\end{abstract}
+
+\newpage
+\tableofcontents
+\newpage
+
+\section{Introduction and Context}
+The depletion of groundwater is accelerated by the proliferation of undeclared boreholes, often powered by clandestine solar installations. Physical field detection being slow and costly, \textit{AquaWatch Tunisia} digitizes and automates this surveillance via Earth observation from space. The system is designed as a decision-making SaaS (Software as a Service) that centralizes agronomic and infrastructural anomalies.
+
+\section{Global Architecture and Network Topology}
+The platform is built around a modern, asynchronous, and highly decoupled client-server architecture.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{system/system_architecture.png}
+    \caption{High-Level Architecture of AquaWatch Tunisia}
+\end{figure}
+
+\subsection{Presentation Layer (React.js Frontend)}
+The web client is a Single Page Application (SPA) developed with \textbf{React.js} and powered by the \textbf{Vite} bundler for ultra-fast native compilation. It follows a strict component-based architecture:
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{system/page1_demo.png}
+    \caption{Main Analytics Dashboard}
+\end{figure}
+
+\begin{itemize}[label=$\bullet$]
+    \item \textbf{Multi-layer Cartographic Management:} Based on \texttt{Leaflet.js} and \texttt{React-Leaflet}. The map overlays a hybrid background (ESRI Satellite Image, OpenStreetMap Planar, CartoDB Dark Mode) with vector layers. Clusters (\texttt{MarkerClusterGroup}) allow for smooth navigation even with thousands of points of interest simultaneously on the map.
+    
+    \begin{figure}[H]
+        \centering
+        \includegraphics[width=0.9\textwidth]{system/page2_demo.png}
+        \caption{Real-Time Interactive Satellite Ground Map}
+    \end{figure}
+
+    \item \textbf{Reactive Data Visualization:} Components developed via \texttt{Chart.js}. The application embeds complex visualizations (Doughnut charts for danger scores, comparative \textit{Bar charts} by governorate) that recount dynamically thanks to \textit{React Hooks} as soon as the user filters data by city.
+    \item \textbf{System Polling Mechanism:} The frontend implements an asynchronous loop that polls the API at a defined interval until the backend's heavy data ingestion is fully available, thus avoiding UI Thread Blocking.
+    \item \textbf{Third-Party API Calls:} The frontend enriches local API data with reverse geocoding requests via \textbf{Nominatim} and real-time climate readings (temperature, soil moisture) via \textbf{Open-Meteo API}.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{system/demo (details puits).png}
+    \caption{Detailed Analytics Popup for a Critical Well}
+\end{figure}
+
+\subsection{Logic and Server Layer (Python/Flask Backend)}
+The core engine, written in optimized Python, relies on the lightweight \textbf{Flask} framework.
+\begin{itemize}[label=$\bullet$]
+    \item \textbf{Asynchronous Thread Processing:} Compiling the dataset (OSM download, mathematical inference, GeoJSON structuring) being computationally expensive, it is offloaded to a \textit{Daemon Thread}. The production server never freezes during massive ingestion.
+    \item \textbf{Local Memory Caching:} Complex matrices and static data (location of legitimate wells) are kept in RAM and persisted periodically. The cache is refreshed incrementally, reducing the carbon and financial footprint of cloud queries.
+    \item \textbf{RESTful CORS Interface:} The strict and protected API gateway allows total separation of the frontend and backend, facilitating future deployment of algorithmic logic on dedicated clusters.
+\end{itemize}
+
+\section{Artificial Intelligence Detection Pipeline}
+The hard core of AquaWatch Tunisia is its multi-factor cross-referencing engine. To minimize false positives (such as a naturally green zone), the decision-making is hybrid.
+
+\subsection{Visual Deep Learning (YOLOv5)}
+The first step of the pipeline relies on Computer Vision. \textbf{CNN} (Convolutional Neural Networks) architectures, specifically YOLOv5, scan infrared and spectral imagery packets to identify, down to the meter, the isolated rectangular shapes typical of \textbf{solar panels} powering illegal pumps in the desert. This module returns a probability score (\texttt{solar\_prob}).
+
+\subsection{Satellite Remote Sensing Indices Calculation}
+Next, geospatial processes extract vital metrics from satellites such as Sentinel-2:
+\begin{itemize}
+    \item \textbf{NDVI Anomaly (Normalized Difference Vegetation Index):} It compares the reflection of near-infrared light. Any anomaly or unexpected explosive development of chlorophyll in an extraction zone indicates irrigated crop growth.
+    \item \textbf{Water Stress Index (SPI \& Soil Temperature Analysis):} The algorithm checks if the country's zone is biologically undergoing a drought phase. A green oasis in the middle of a rainless month reinforces the idea of groundwater pumping.
+    \item \textbf{Isolation Scoring:} Distance calculated (Haversine algorithm) between the suspect point and the nearest urban area or legal well (declared on government databases or OpenStreetMap).
+\end{itemize}
+
+\subsection{Fusion and Decision by Random Forest}
+An ensemble Machine Learning model, \textbf{Random Forest Regressor} (implemented via the reference module \texttt{scikit-learn}), aggregates these factors. Trained on metadata (100 estimators, maximum depth optimized to 8 nodes to limit overfitting), the model discovers nonlinear correlations inaccessible to humans.
+
+The Random Forest combines: $\vec{X} = [\texttt{solar\_prob}, \texttt{ndvi\_anomaly}, \texttt{water\_stress}]$. \\
+It produces a \textit{Global Risk Score} ($Y \in [0, 1]$).
+If $Y < 0.35$, the well is ignored. If it is between $0.35$ and $0.70$, it is classified as a \textit{Moderate Suspect}. Beyond $0.70$, it is a \textit{Critical} priority alarm.
+
+\section{Generative Artificial Intelligence Module (AquaBot)}
+To make these Machine Learning algorithms understandable to government officials, AquaWatch integrates \textbf{AquaBot}, an omniscient LLM assistant.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{system/Rag_reponse_image.png}
+    \caption{AquaBot Interface utilizing Live RAG}
+\end{figure}
+
+\subsection{High-Performance Inference via Groq}
+Unlike classic cloud solutions, AquaBot relies on the LPU (Language Processing Unit) processor from \textbf{Groq}, guaranteeing instant inference of Meta's ultra-heavy \textit{Llama-3.3-70B-Versatile} model. The architecture supports massive scaling without any latency degradation, a crucial criterion for real-time web analyses of emergency states.
+
+\subsection{RAG (Retrieval-Augmented Generation) Mechanics}
+An offline Large Language Model would never know the number of wells drilled yesterday. To overcome this, the Flask API route acts as a RAG orchestrator:
+\begin{enumerate}
+    \item When a user asks a question (e.g., "Which is the most affected area?").
+    \item The API captures and generates a dynamically anchored System Prompt. It downloads the DB live and injects into the AI's temporary memory (in a silent preamble) vital statistical counts, the list of "5 Critical Threats", and weather conditions.
+    \item The Llama 3.3 model reads this "live" data, generates a contextualized diagnosis, and returns it in the frontend to the user with absolute absolute precision, without ever suffering from geographical \textit{hallucinations}.
+\end{enumerate}
+
+\section{Security and Deployment Perspective}
+The computational core can be directly containerized under \textbf{Docker}. The backend uses a standardized WSGI proxy such as Gunicorn to handle concurrent routing in production. From an evolutionary perspective, the weights of the Random Forest classifier (\texttt{.joblib}) can be recycled and refined via Active Learning once agents are sent to the field to validate the true pumping rate.
+
+\section{Final Conclusion}
+The architectural philosophy of AquaWatch is based on this technological \textit{trident}: The trained eye of \textbf{Computer Vision (YOLO)}, the rigorous arithmetical rationality of \textbf{classical Machine Learning (Random Forest)} and the educational synthesis of \textbf{Generative AI (LLM RAG Groq)}. This global pipeline positions EcoWave 2024 as a unique, scalable platform concretely adapted to the challenge of water economy in Tunisia.
+
+\end{document}

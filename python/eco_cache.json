@@ -1,0 +1,2823 @@
+{
+  "climate_33.58_10.65": {
+    "precip_3m_mm": 0.8,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.789,
+    "drought_level": "severe"
+  },
+  "climate_33.64_10.35": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.801,
+    "drought_level": "severe"
+  },
+  "climate_33.63_10.76": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.819,
+    "drought_level": "severe"
+  },
+  "climate_33.32_10.63": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.82,
+    "drought_level": "severe"
+  },
+  "climate_33.08_10.46": {
+    "precip_3m_mm": 0.5,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.875,
+    "drought_level": "severe"
+  },
+  "climate_34.22_8.88": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.6,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.943,
+    "drought_level": "severe"
+  },
+  "climate_34.62_8.49": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.888,
+    "drought_level": "severe"
+  },
+  "climate_34.53_8.56": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.861,
+    "drought_level": "severe"
+  },
+  "climate_34.26_8.85": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.6,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.943,
+    "drought_level": "severe"
+  },
+  "climate_34.23_8.73": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.6,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.941,
+    "drought_level": "severe"
+  },
+  "climate_33.96_8.74": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.958,
+    "drought_level": "severe"
+  },
+  "climate_33.93_9.13": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.961,
+    "drought_level": "severe"
+  },
+  "climate_33.68_8.96": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.968,
+    "drought_level": "severe"
+  },
+  "climate_33.89_9.08": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.957,
+    "drought_level": "severe"
+  },
+  "climate_33.57_8.82": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.969,
+    "drought_level": "severe"
+  },
+  "climate_34.11_8.06": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.967,
+    "drought_level": "severe"
+  },
+  "climate_33.96_7.92": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.972,
+    "drought_level": "severe"
+  },
+  "climate_33.89_7.93": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.975,
+    "drought_level": "severe"
+  },
+  "climate_33.90_7.94": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.975,
+    "drought_level": "severe"
+  },
+  "climate_34.11_8.18": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.965,
+    "drought_level": "severe"
+  },
+  "climate_33.55_10.55": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.813,
+    "drought_level": "severe"
+  },
+  "climate_33.65_10.26": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.809,
+    "drought_level": "severe"
+  },
+  "climate_33.42_10.42": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.814,
+    "drought_level": "severe"
+  },
+  "climate_33.09_10.73": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.857,
+    "drought_level": "severe"
+  },
+  "climate_33.54_10.50": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.812,
+    "drought_level": "severe"
+  },
+  "climate_34.70_8.84": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.869,
+    "drought_level": "severe"
+  },
+  "climate_34.38_8.79": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.4,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.926,
+    "drought_level": "severe"
+  },
+  "climate_34.37_8.75": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.5,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.929,
+    "drought_level": "severe"
+  },
+  "climate_34.47_8.65": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.5,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.927,
+    "drought_level": "severe"
+  },
+  "climate_34.30_8.78": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.6,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.933,
+    "drought_level": "severe"
+  },
+  "climate_33.87_9.07": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.957,
+    "drought_level": "severe"
+  },
+  "climate_33.87_8.74": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.969,
+    "drought_level": "severe"
+  },
+  "climate_33.57_8.83": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.969,
+    "drought_level": "severe"
+  },
+  "climate_33.71_9.17": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.947,
+    "drought_level": "severe"
+  },
+  "climate_33.77_9.05": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.957,
+    "drought_level": "severe"
+  },
+  "climate_34.11_8.04": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.967,
+    "drought_level": "severe"
+  },
+  "climate_33.74_8.15": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.4,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.983,
+    "drought_level": "severe"
+  },
+  "climate_33.91_7.99": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.966,
+    "drought_level": "severe"
+  },
+  "climate_34.18_8.27": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.963,
+    "drought_level": "severe"
+  },
+  "climate_33.13_10.36": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.855,
+    "drought_level": "severe"
+  },
+  "climate_33.07_10.55": {
+    "precip_3m_mm": 0.5,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.868,
+    "drought_level": "severe"
+  },
+  "climate_33.62_10.37": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.801,
+    "drought_level": "severe"
+  },
+  "climate_33.57_10.28": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.805,
+    "drought_level": "severe"
+  },
+  "climate_33.07_10.50": {
+    "precip_3m_mm": 0.5,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.874,
+    "drought_level": "severe"
+  },
+  "climate_34.21_8.95": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.4,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.912,
+    "drought_level": "severe"
+  },
+  "climate_34.30_8.59": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.6,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.95,
+    "drought_level": "severe"
+  },
+  "climate_34.44_8.90": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.895,
+    "drought_level": "severe"
+  },
+  "climate_34.20_9.00": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.872,
+    "drought_level": "severe"
+  },
+  "climate_33.51_9.25": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.956,
+    "drought_level": "severe"
+  },
+  "climate_33.47_8.79": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.971,
+    "drought_level": "severe"
+  },
+  "climate_33.82_8.80": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.971,
+    "drought_level": "severe"
+  },
+  "climate_33.50_9.17": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.959,
+    "drought_level": "severe"
+  },
+  "climate_33.85_8.77": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.969,
+    "drought_level": "severe"
+  },
+  "climate_33.74_8.02": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.98,
+    "drought_level": "severe"
+  },
+  "climate_34.13_8.43": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.957,
+    "drought_level": "severe"
+  },
+  "climate_33.87_7.98": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.973,
+    "drought_level": "severe"
+  },
+  "climate_33.77_7.86": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.983,
+    "drought_level": "severe"
+  },
+  "climate_33.68_8.42": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.975,
+    "drought_level": "severe"
+  },
+  "climate_33.56_10.66": {
+    "precip_3m_mm": 0.8,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.768,
+    "drought_level": "severe"
+  },
+  "climate_33.31_10.40": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.838,
+    "drought_level": "severe"
+  },
+  "climate_33.12_10.61": {
+    "precip_3m_mm": 0.5,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.859,
+    "drought_level": "severe"
+  },
+  "climate_33.34_10.43": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.834,
+    "drought_level": "severe"
+  },
+  "climate_33.62_10.56": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.816,
+    "drought_level": "severe"
+  },
+  "climate_34.66_8.69": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.87,
+    "drought_level": "severe"
+  },
+  "climate_34.19_9.08": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.6,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.896,
+    "drought_level": "severe"
+  },
+  "climate_34.52_9.04": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.876,
+    "drought_level": "severe"
+  },
+  "climate_34.41_8.87": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.4,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.923,
+    "drought_level": "severe"
+  },
+  "climate_34.22_8.93": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.949,
+    "drought_level": "severe"
+  },
+  "climate_33.97_9.26": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.96,
+    "drought_level": "severe"
+  },
+  "climate_33.51_9.02": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.966,
+    "drought_level": "severe"
+  },
+  "climate_33.55_9.07": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.967,
+    "drought_level": "severe"
+  },
+  "climate_33.57_8.99": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.967,
+    "drought_level": "severe"
+  },
+  "climate_33.70_9.20": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.947,
+    "drought_level": "severe"
+  },
+  "climate_34.09_8.36": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.958,
+    "drought_level": "severe"
+  },
+  "climate_33.86_8.22": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.973,
+    "drought_level": "severe"
+  },
+  "climate_33.79_7.97": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.98,
+    "drought_level": "severe"
+  },
+  "climate_34.07_8.17": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.967,
+    "drought_level": "severe"
+  },
+  "climate_33.64_8.31": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.4,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.98,
+    "drought_level": "severe"
+  },
+  "climate_33.15_10.21": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.911,
+    "drought_level": "severe"
+  },
+  "climate_33.40_10.47": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.816,
+    "drought_level": "severe"
+  },
+  "climate_33.06_10.26": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.903,
+    "drought_level": "severe"
+  },
+  "climate_33.63_10.53": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.815,
+    "drought_level": "severe"
+  },
+  "climate_33.21_10.50": {
+    "precip_3m_mm": 0.5,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.864,
+    "drought_level": "severe"
+  },
+  "climate_34.45_8.60": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.5,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.928,
+    "drought_level": "severe"
+  },
+  "climate_34.54_8.63": {
+    "precip_3m_mm": 0.5,
+    "et0_3m_mm": 3.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.852,
+    "drought_level": "severe"
+  },
+  "climate_34.70_8.57": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.879,
+    "drought_level": "severe"
+  },
+  "climate_34.69_8.75": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.866,
+    "drought_level": "severe"
+  },
+  "climate_34.43_8.79": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.899,
+    "drought_level": "severe"
+  },
+  "climate_33.51_8.74": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.974,
+    "drought_level": "severe"
+  },
+  "climate_33.69_8.97": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.965,
+    "drought_level": "severe"
+  },
+  "climate_33.96_9.06": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.959,
+    "drought_level": "severe"
+  },
+  "climate_33.43_8.73": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.976,
+    "drought_level": "severe"
+  },
+  "climate_33.52_8.71": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.976,
+    "drought_level": "severe"
+  },
+  "climate_33.80_8.39": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.973,
+    "drought_level": "severe"
+  },
+  "climate_34.06_7.90": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.962,
+    "drought_level": "severe"
+  },
+  "climate_34.09_8.19": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.967,
+    "drought_level": "severe"
+  },
+  "climate_33.95_8.30": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.968,
+    "drought_level": "severe"
+  },
+  "climate_33.91_8.29": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.968,
+    "drought_level": "severe"
+  },
+  "climate_33.27_10.41": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.853,
+    "drought_level": "severe"
+  },
+  "climate_33.30_10.51": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.834,
+    "drought_level": "severe"
+  },
+  "climate_33.44_10.36": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.808,
+    "drought_level": "severe"
+  },
+  "climate_33.48_10.25": {
+    "precip_3m_mm": 0.8,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.787,
+    "drought_level": "severe"
+  },
+  "climate_33.54_10.69": {
+    "precip_3m_mm": 0.8,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.769,
+    "drought_level": "severe"
+  },
+  "climate_34.71_8.70": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.868,
+    "drought_level": "severe"
+  },
+  "climate_34.40_8.98": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.4,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.903,
+    "drought_level": "severe"
+  },
+  "climate_34.20_9.03": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.872,
+    "drought_level": "severe"
+  },
+  "climate_34.18_8.99": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.4,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.874,
+    "drought_level": "severe"
+  },
+  "climate_34.21_8.79": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.6,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.94,
+    "drought_level": "severe"
+  },
+  "climate_33.40_8.88": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.975,
+    "drought_level": "severe"
+  },
+  "climate_33.43_8.91": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.969,
+    "drought_level": "severe"
+  },
+  "climate_33.53_9.20": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.959,
+    "drought_level": "severe"
+  },
+  "climate_33.41_8.74": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.976,
+    "drought_level": "severe"
+  },
+  "climate_33.77_8.69": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.974,
+    "drought_level": "severe"
+  },
+  "climate_33.73_7.94": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.981,
+    "drought_level": "severe"
+  },
+  "climate_33.81_8.35": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.973,
+    "drought_level": "severe"
+  },
+  "climate_34.18_8.37": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.958,
+    "drought_level": "severe"
+  },
+  "climate_34.00_8.06": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.97,
+    "drought_level": "severe"
+  },
+  "climate_33.78_8.28": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.975,
+    "drought_level": "severe"
+  },
+  "climate_33.37_10.73": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.835,
+    "drought_level": "severe"
+  },
+  "climate_33.25_10.49": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.852,
+    "drought_level": "severe"
+  },
+  "climate_33.36_10.33": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.817,
+    "drought_level": "severe"
+  },
+  "climate_33.21_10.41": {
+    "precip_3m_mm": 0.5,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.865,
+    "drought_level": "severe"
+  },
+  "climate_33.43_10.67": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.81,
+    "drought_level": "severe"
+  },
+  "climate_34.62_8.61": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.89,
+    "drought_level": "severe"
+  },
+  "climate_34.29_8.51": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.945,
+    "drought_level": "severe"
+  },
+  "climate_34.20_8.50": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.958,
+    "drought_level": "severe"
+  },
+  "climate_34.20_8.62": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.944,
+    "drought_level": "severe"
+  },
+  "climate_34.24_8.97": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.6,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.938,
+    "drought_level": "severe"
+  },
+  "climate_33.62_8.73": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.97,
+    "drought_level": "severe"
+  },
+  "climate_33.64_8.96": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.966,
+    "drought_level": "severe"
+  },
+  "climate_33.90_8.70": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.969,
+    "drought_level": "severe"
+  },
+  "climate_33.83_8.91": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.971,
+    "drought_level": "severe"
+  },
+  "climate_33.89_9.09": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.957,
+    "drought_level": "severe"
+  },
+  "climate_33.72_8.13": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.4,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.983,
+    "drought_level": "severe"
+  },
+  "climate_34.15_7.87": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.961,
+    "drought_level": "severe"
+  },
+  "climate_33.87_8.05": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.973,
+    "drought_level": "severe"
+  },
+  "climate_33.63_8.21": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.5,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.978,
+    "drought_level": "severe"
+  },
+  "climate_33.79_8.14": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.978,
+    "drought_level": "severe"
+  },
+  "climate_33.53_10.50": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.808,
+    "drought_level": "severe"
+  },
+  "climate_33.29_10.53": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.827,
+    "drought_level": "severe"
+  },
+  "climate_33.56_10.50": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.812,
+    "drought_level": "severe"
+  },
+  "climate_33.48_10.77": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.6,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.815,
+    "drought_level": "severe"
+  },
+  "climate_33.49_10.75": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.836,
+    "drought_level": "severe"
+  },
+  "climate_34.33_8.62": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.6,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.941,
+    "drought_level": "severe"
+  },
+  "climate_34.58_8.62": {
+    "precip_3m_mm": 0.5,
+    "et0_3m_mm": 3.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.853,
+    "drought_level": "severe"
+  },
+  "climate_34.53_8.95": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.87,
+    "drought_level": "severe"
+  },
+  "climate_34.52_8.63": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.878,
+    "drought_level": "severe"
+  },
+  "climate_34.20_8.91": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.6,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.915,
+    "drought_level": "severe"
+  },
+  "climate_33.48_8.98": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.966,
+    "drought_level": "severe"
+  },
+  "climate_33.44_9.12": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.959,
+    "drought_level": "severe"
+  },
+  "climate_33.79_8.99": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.962,
+    "drought_level": "severe"
+  },
+  "climate_33.40_8.75": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.978,
+    "drought_level": "severe"
+  },
+  "climate_33.69_8.88": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.969,
+    "drought_level": "severe"
+  },
+  "climate_33.99_8.05": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.97,
+    "drought_level": "severe"
+  },
+  "climate_33.82_8.25": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.977,
+    "drought_level": "severe"
+  },
+  "climate_33.84_7.85": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.982,
+    "drought_level": "severe"
+  },
+  "climate_33.79_8.42": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.976,
+    "drought_level": "severe"
+  },
+  "climate_33.89_7.91": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.979,
+    "drought_level": "severe"
+  },
+  "climate_33.40_10.49": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.816,
+    "drought_level": "severe"
+  },
+  "climate_33.20_10.65": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.845,
+    "drought_level": "severe"
+  },
+  "climate_33.34_10.39": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.838,
+    "drought_level": "severe"
+  },
+  "climate_33.36_10.29": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.816,
+    "drought_level": "severe"
+  },
+  "climate_33.60_10.73": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.819,
+    "drought_level": "severe"
+  },
+  "climate_34.60_8.97": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.868,
+    "drought_level": "severe"
+  },
+  "climate_34.35_9.00": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.6,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.937,
+    "drought_level": "severe"
+  },
+  "climate_34.67_8.71": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.87,
+    "drought_level": "severe"
+  },
+  "climate_34.12_8.58": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.951,
+    "drought_level": "severe"
+  },
+  "climate_34.20_9.04": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.4,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.876,
+    "drought_level": "severe"
+  },
+  "climate_33.94_8.78": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.958,
+    "drought_level": "severe"
+  },
+  "climate_33.85_8.96": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.967,
+    "drought_level": "severe"
+  },
+  "climate_33.55_8.87": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.967,
+    "drought_level": "severe"
+  },
+  "climate_33.50_8.73": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.974,
+    "drought_level": "severe"
+  },
+  "climate_33.74_9.10": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.95,
+    "drought_level": "severe"
+  },
+  "climate_33.68_7.90": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.979,
+    "drought_level": "severe"
+  },
+  "climate_33.94_8.23": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.968,
+    "drought_level": "severe"
+  },
+  "climate_34.13_7.85": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.961,
+    "drought_level": "severe"
+  },
+  "climate_33.76_7.88": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.983,
+    "drought_level": "severe"
+  },
+  "climate_34.12_7.95": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.965,
+    "drought_level": "severe"
+  },
+  "climate_33.49_10.45": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.812,
+    "drought_level": "severe"
+  },
+  "climate_33.30_10.49": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.834,
+    "drought_level": "severe"
+  },
+  "climate_33.31_10.49": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.834,
+    "drought_level": "severe"
+  },
+  "climate_33.45_10.68": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.81,
+    "drought_level": "severe"
+  },
+  "climate_33.45_10.47": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.809,
+    "drought_level": "severe"
+  },
+  "climate_34.30_8.58": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.6,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.95,
+    "drought_level": "severe"
+  },
+  "climate_34.34_8.83": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.5,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.932,
+    "drought_level": "severe"
+  },
+  "climate_34.47_8.85": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.895,
+    "drought_level": "severe"
+  },
+  "climate_33.59_10.78": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.6,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.815,
+    "drought_level": "severe"
+  },
+  "climate_33.62_10.65": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.809,
+    "drought_level": "severe"
+  },
+  "climate_33.16_10.38": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.852,
+    "drought_level": "severe"
+  },
+  "climate_33.38_10.37": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.82,
+    "drought_level": "severe"
+  },
+  "climate_34.19_8.95": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.909,
+    "drought_level": "severe"
+  },
+  "climate_34.64_8.75": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.865,
+    "drought_level": "severe"
+  },
+  "climate_34.66_8.51": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.885,
+    "drought_level": "severe"
+  },
+  "climate_34.42_8.71": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.6,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.921,
+    "drought_level": "severe"
+  },
+  "climate_34.48_8.98": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.873,
+    "drought_level": "severe"
+  },
+  "climate_33.80_9.05": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.956,
+    "drought_level": "severe"
+  },
+  "climate_33.66_8.69": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.97,
+    "drought_level": "severe"
+  },
+  "climate_33.64_8.86": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.966,
+    "drought_level": "severe"
+  },
+  "climate_33.97_9.05": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.965,
+    "drought_level": "severe"
+  },
+  "climate_33.86_8.80": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.969,
+    "drought_level": "severe"
+  },
+  "climate_33.87_8.31": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.972,
+    "drought_level": "severe"
+  },
+  "climate_33.93_8.23": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.968,
+    "drought_level": "severe"
+  },
+  "climate_33.81_8.24": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.977,
+    "drought_level": "severe"
+  },
+  "climate_33.75_8.02": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.98,
+    "drought_level": "severe"
+  },
+  "climate_33.82_8.30": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.975,
+    "drought_level": "severe"
+  },
+  "climate_33.16_10.63": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.845,
+    "drought_level": "severe"
+  },
+  "climate_33.25_10.23": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.84,
+    "drought_level": "severe"
+  },
+  "climate_33.49_10.44": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.812,
+    "drought_level": "severe"
+  },
+  "climate_33.36_10.27": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.809,
+    "drought_level": "severe"
+  },
+  "climate_33.60_10.66": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.819,
+    "drought_level": "severe"
+  },
+  "climate_34.26_8.82": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.6,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.943,
+    "drought_level": "severe"
+  },
+  "climate_34.61_8.72": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.865,
+    "drought_level": "severe"
+  },
+  "climate_34.59_8.55": {
+    "precip_3m_mm": 0.5,
+    "et0_3m_mm": 3.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.85,
+    "drought_level": "severe"
+  },
+  "climate_34.41_8.93": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.884,
+    "drought_level": "severe"
+  },
+  "climate_34.21_9.04": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.4,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.875,
+    "drought_level": "severe"
+  },
+  "climate_33.46_9.24": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.955,
+    "drought_level": "severe"
+  },
+  "climate_33.78_9.08": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.957,
+    "drought_level": "severe"
+  },
+  "climate_33.51_8.70": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.976,
+    "drought_level": "severe"
+  },
+  "climate_33.73_9.00": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.966,
+    "drought_level": "severe"
+  },
+  "climate_33.43_8.86": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.973,
+    "drought_level": "severe"
+  },
+  "climate_33.68_7.83": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.977,
+    "drought_level": "severe"
+  },
+  "climate_33.85_8.36": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.971,
+    "drought_level": "severe"
+  },
+  "climate_33.80_8.40": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.973,
+    "drought_level": "severe"
+  },
+  "climate_34.21_8.25": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.963,
+    "drought_level": "severe"
+  },
+  "climate_33.86_8.36": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.971,
+    "drought_level": "severe"
+  },
+  "climate_33.56_10.54": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.813,
+    "drought_level": "severe"
+  },
+  "climate_33.18_10.32": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.843,
+    "drought_level": "severe"
+  },
+  "climate_33.44_10.78": {
+    "precip_3m_mm": 0.5,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.854,
+    "drought_level": "severe"
+  },
+  "climate_33.35_10.49": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.816,
+    "drought_level": "severe"
+  },
+  "climate_34.60_8.78": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.866,
+    "drought_level": "severe"
+  },
+  "climate_34.55_8.95": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.87,
+    "drought_level": "severe"
+  },
+  "climate_34.54_8.78": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.877,
+    "drought_level": "severe"
+  },
+  "climate_34.51_9.03": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.873,
+    "drought_level": "severe"
+  },
+  "climate_34.42_8.96": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.884,
+    "drought_level": "severe"
+  },
+  "climate_33.46_8.83": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.972,
+    "drought_level": "severe"
+  },
+  "climate_33.82_9.01": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.962,
+    "drought_level": "severe"
+  },
+  "climate_33.48_9.20": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.959,
+    "drought_level": "severe"
+  },
+  "climate_33.98_9.15": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.965,
+    "drought_level": "severe"
+  },
+  "climate_33.60_8.73": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.97,
+    "drought_level": "severe"
+  },
+  "climate_34.15_7.97": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.965,
+    "drought_level": "severe"
+  },
+  "climate_34.14_7.85": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.961,
+    "drought_level": "severe"
+  },
+  "climate_33.38_10.66": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.814,
+    "drought_level": "severe"
+  },
+  "climate_33.91_8.05": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.965,
+    "drought_level": "severe"
+  },
+  "climate_33.73_8.29": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.977,
+    "drought_level": "severe"
+  },
+  "climate_33.85_8.07": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.973,
+    "drought_level": "severe"
+  },
+  "climate_36.06_8.88": {
+    "precip_3m_mm": 1.5,
+    "et0_3m_mm": 2.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.324,
+    "drought_level": "low"
+  },
+  "climate_33.06_10.33": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.897,
+    "drought_level": "severe"
+  },
+  "climate_33.14_10.33": {
+    "precip_3m_mm": 0.5,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.874,
+    "drought_level": "severe"
+  },
+  "climate_33.37_10.27": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.809,
+    "drought_level": "severe"
+  },
+  "climate_33.29_10.72": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.82,
+    "drought_level": "severe"
+  },
+  "climate_33.08_10.30": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.897,
+    "drought_level": "severe"
+  },
+  "climate_34.16_8.80": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.6,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.94,
+    "drought_level": "severe"
+  },
+  "climate_34.37_8.52": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.6,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.931,
+    "drought_level": "severe"
+  },
+  "climate_34.70_8.82": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.87,
+    "drought_level": "severe"
+  },
+  "climate_34.40_8.80": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.4,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.925,
+    "drought_level": "severe"
+  },
+  "climate_34.13_8.92": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.931,
+    "drought_level": "severe"
+  },
+  "climate_33.45_9.19": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.958,
+    "drought_level": "severe"
+  },
+  "climate_33.73_8.92": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.968,
+    "drought_level": "severe"
+  },
+  "climate_33.83_9.20": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.949,
+    "drought_level": "severe"
+  },
+  "climate_33.82_8.83": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.971,
+    "drought_level": "severe"
+  },
+  "climate_33.54_8.90": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.967,
+    "drought_level": "severe"
+  },
+  "climate_34.05_8.38": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.955,
+    "drought_level": "severe"
+  },
+  "climate_33.96_7.90": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.976,
+    "drought_level": "severe"
+  },
+  "climate_33.88_8.03": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.973,
+    "drought_level": "severe"
+  },
+  "climate_33.86_8.11": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.971,
+    "drought_level": "severe"
+  },
+  "climate_34.20_8.18": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.963,
+    "drought_level": "severe"
+  },
+  "climate_33.12_10.39": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.858,
+    "drought_level": "severe"
+  },
+  "climate_33.12_10.27": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.896,
+    "drought_level": "severe"
+  },
+  "climate_33.31_10.23": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.836,
+    "drought_level": "severe"
+  },
+  "climate_33.36_10.47": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.819,
+    "drought_level": "severe"
+  },
+  "climate_33.17_10.35": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.851,
+    "drought_level": "severe"
+  },
+  "climate_34.69_8.62": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.879,
+    "drought_level": "severe"
+  },
+  "climate_34.32_8.96": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.6,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.94,
+    "drought_level": "severe"
+  },
+  "climate_34.21_8.60": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.943,
+    "drought_level": "severe"
+  },
+  "climate_34.51_8.99": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.873,
+    "drought_level": "severe"
+  },
+  "climate_34.63_8.76": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.865,
+    "drought_level": "severe"
+  },
+  "climate_33.67_8.89": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.969,
+    "drought_level": "severe"
+  },
+  "climate_33.68_9.14": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.958,
+    "drought_level": "severe"
+  },
+  "climate_33.48_9.26": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.956,
+    "drought_level": "severe"
+  },
+  "climate_33.77_8.92": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.968,
+    "drought_level": "severe"
+  },
+  "climate_33.71_9.03": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.961,
+    "drought_level": "severe"
+  },
+  "climate_34.00_8.32": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.966,
+    "drought_level": "severe"
+  },
+  "climate_34.00_8.26": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.965,
+    "drought_level": "severe"
+  },
+  "climate_33.95_8.08": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.966,
+    "drought_level": "severe"
+  },
+  "climate_34.22_7.99": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.97,
+    "drought_level": "severe"
+  },
+  "climate_33.70_8.36": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.977,
+    "drought_level": "severe"
+  },
+  "climate_33.06_10.65": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.859,
+    "drought_level": "severe"
+  },
+  "climate_33.35_10.54": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.812,
+    "drought_level": "severe"
+  },
+  "climate_33.06_10.73": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.857,
+    "drought_level": "severe"
+  },
+  "climate_33.24_10.78": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.822,
+    "drought_level": "severe"
+  },
+  "climate_33.61_10.59": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.816,
+    "drought_level": "severe"
+  },
+  "climate_34.18_9.02": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.5,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.879,
+    "drought_level": "severe"
+  },
+  "climate_34.51_8.70": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.889,
+    "drought_level": "severe"
+  },
+  "climate_34.38_8.82": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.4,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.925,
+    "drought_level": "severe"
+  },
+  "climate_34.53_8.59": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.864,
+    "drought_level": "severe"
+  },
+  "climate_34.34_8.82": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.5,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.932,
+    "drought_level": "severe"
+  },
+  "climate_34.00_8.80": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.953,
+    "drought_level": "severe"
+  },
+  "climate_33.88_8.93": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.967,
+    "drought_level": "severe"
+  },
+  "climate_33.93_9.03": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.957,
+    "drought_level": "severe"
+  },
+  "climate_33.67_9.12": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.958,
+    "drought_level": "severe"
+  },
+  "climate_33.70_8.75": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.973,
+    "drought_level": "severe"
+  },
+  "climate_34.04_8.29": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.957,
+    "drought_level": "severe"
+  },
+  "climate_33.88_8.10": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.971,
+    "drought_level": "severe"
+  },
+  "climate_33.72_8.16": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.4,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.981,
+    "drought_level": "severe"
+  },
+  "climate_33.76_8.37": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.977,
+    "drought_level": "severe"
+  },
+  "climate_34.19_7.94": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.965,
+    "drought_level": "severe"
+  },
+  "climate_33.55_10.69": {
+    "precip_3m_mm": 0.8,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.769,
+    "drought_level": "severe"
+  },
+  "climate_33.40_10.39": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.82,
+    "drought_level": "severe"
+  },
+  "climate_33.37_10.33": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.817,
+    "drought_level": "severe"
+  },
+  "climate_33.10_10.46": {
+    "precip_3m_mm": 0.5,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.868,
+    "drought_level": "severe"
+  },
+  "climate_33.20_10.62": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.845,
+    "drought_level": "severe"
+  },
+  "climate_34.36_9.01": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.5,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.906,
+    "drought_level": "severe"
+  },
+  "climate_34.42_8.79": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.9,
+    "drought_level": "severe"
+  },
+  "climate_34.43_8.99": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.4,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.88,
+    "drought_level": "severe"
+  },
+  "climate_34.23_8.49": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.957,
+    "drought_level": "severe"
+  },
+  "climate_34.38_8.80": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.4,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.925,
+    "drought_level": "severe"
+  },
+  "climate_33.66_8.86": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.969,
+    "drought_level": "severe"
+  },
+  "climate_33.99_9.03": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.965,
+    "drought_level": "severe"
+  },
+  "climate_33.44_8.94": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.969,
+    "drought_level": "severe"
+  },
+  "climate_33.54_8.81": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.969,
+    "drought_level": "severe"
+  },
+  "climate_33.47_8.86": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.97,
+    "drought_level": "severe"
+  },
+  "climate_34.07_8.30": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.957,
+    "drought_level": "severe"
+  },
+  "climate_33.96_8.06": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.966,
+    "drought_level": "severe"
+  },
+  "climate_33.93_8.34": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.968,
+    "drought_level": "severe"
+  },
+  "climate_34.01_7.94": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.97,
+    "drought_level": "severe"
+  },
+  "climate_34.13_8.03": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.967,
+    "drought_level": "severe"
+  },
+  "climate_33.40_10.76": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.836,
+    "drought_level": "severe"
+  },
+  "climate_33.06_10.52": {
+    "precip_3m_mm": 0.5,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.874,
+    "drought_level": "severe"
+  },
+  "climate_33.64_10.20": {
+    "precip_3m_mm": 0.8,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.797,
+    "drought_level": "severe"
+  },
+  "climate_33.36_10.67": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.814,
+    "drought_level": "severe"
+  },
+  "climate_33.51_10.29": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.804,
+    "drought_level": "severe"
+  },
+  "climate_34.14_8.82": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.934,
+    "drought_level": "severe"
+  },
+  "climate_34.67_9.02": {
+    "precip_3m_mm": 0.5,
+    "et0_3m_mm": 3.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.831,
+    "drought_level": "severe"
+  },
+  "climate_34.42_8.73": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.4,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.901,
+    "drought_level": "severe"
+  },
+  "climate_34.32_8.69": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.943,
+    "drought_level": "severe"
+  },
+  "climate_34.55_8.67": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.886,
+    "drought_level": "severe"
+  },
+  "climate_33.97_8.74": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.951,
+    "drought_level": "severe"
+  },
+  "climate_33.40_8.77": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.978,
+    "drought_level": "severe"
+  },
+  "climate_33.43_8.98": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.965,
+    "drought_level": "severe"
+  },
+  "climate_33.55_9.06": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.967,
+    "drought_level": "severe"
+  },
+  "climate_34.17_7.88": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.963,
+    "drought_level": "severe"
+  },
+  "climate_33.78_8.01": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.98,
+    "drought_level": "severe"
+  },
+  "climate_34.14_8.16": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.965,
+    "drought_level": "severe"
+  },
+  "climate_34.04_8.12": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.969,
+    "drought_level": "severe"
+  },
+  "climate_33.66_8.17": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.4,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.983,
+    "drought_level": "severe"
+  },
+  "climate_35.96_8.98": {
+    "precip_3m_mm": 1.8,
+    "et0_3m_mm": 2.4,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.243,
+    "drought_level": "low"
+  },
+  "climate_33.08_10.43": {
+    "precip_3m_mm": 0.5,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.874,
+    "drought_level": "severe"
+  },
+  "climate_33.18_10.25": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.888,
+    "drought_level": "severe"
+  },
+  "climate_33.52_10.23": {
+    "precip_3m_mm": 0.8,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.787,
+    "drought_level": "severe"
+  },
+  "climate_33.42_10.70": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.811,
+    "drought_level": "severe"
+  },
+  "climate_33.53_10.79": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.6,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.815,
+    "drought_level": "severe"
+  },
+  "climate_34.31_9.08": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.6,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.927,
+    "drought_level": "severe"
+  },
+  "climate_34.20_8.92": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.6,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.916,
+    "drought_level": "severe"
+  },
+  "climate_34.46_8.75": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.897,
+    "drought_level": "severe"
+  },
+  "climate_34.25_8.99": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.6,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.938,
+    "drought_level": "severe"
+  },
+  "climate_34.66_8.90": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.857,
+    "drought_level": "severe"
+  },
+  "climate_33.93_9.20": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.96,
+    "drought_level": "severe"
+  },
+  "climate_33.54_8.99": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.967,
+    "drought_level": "severe"
+  },
+  "climate_33.59_9.04": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.967,
+    "drought_level": "severe"
+  },
+  "climate_33.43_9.16": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.958,
+    "drought_level": "severe"
+  },
+  "climate_33.69_9.25": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.948,
+    "drought_level": "severe"
+  },
+  "climate_34.18_8.19": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.963,
+    "drought_level": "severe"
+  },
+  "climate_33.71_7.93": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.979,
+    "drought_level": "severe"
+  },
+  "climate_33.73_7.83": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.98,
+    "drought_level": "severe"
+  },
+  "climate_34.03_8.05": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.97,
+    "drought_level": "severe"
+  },
+  "climate_34.00_8.28": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.966,
+    "drought_level": "severe"
+  },
+  "climate_33.05_10.29": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.896,
+    "drought_level": "severe"
+  },
+  "climate_33.59_10.42": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.815,
+    "drought_level": "severe"
+  },
+  "climate_33.12_10.53": {
+    "precip_3m_mm": 0.5,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.869,
+    "drought_level": "severe"
+  },
+  "climate_33.29_10.75": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.82,
+    "drought_level": "severe"
+  },
+  "climate_33.24_10.50": {
+    "precip_3m_mm": 0.6,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.852,
+    "drought_level": "severe"
+  },
+  "climate_34.60_8.64": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.892,
+    "drought_level": "severe"
+  },
+  "climate_34.65_8.53": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.893,
+    "drought_level": "severe"
+  },
+  "climate_34.58_8.70": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.885,
+    "drought_level": "severe"
+  },
+  "climate_34.65_9.02": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.863,
+    "drought_level": "severe"
+  },
+  "climate_34.19_9.05": {
+    "precip_3m_mm": 0.4,
+    "et0_3m_mm": 3.5,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.893,
+    "drought_level": "severe"
+  },
+  "climate_33.45_8.96": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.1,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.969,
+    "drought_level": "severe"
+  },
+  "climate_33.47_9.05": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.963,
+    "drought_level": "severe"
+  },
+  "climate_33.89_9.14": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.955,
+    "drought_level": "severe"
+  },
+  "climate_34.00_8.87": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.959,
+    "drought_level": "severe"
+  },
+  "climate_33.50_9.05": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.963,
+    "drought_level": "severe"
+  },
+  "climate_34.14_7.95": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.965,
+    "drought_level": "severe"
+  },
+  "climate_34.20_7.83": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.963,
+    "drought_level": "severe"
+  },
+  "climate_33.69_7.96": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.979,
+    "drought_level": "severe"
+  },
+  "climate_33.63_8.41": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.4,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.978,
+    "drought_level": "severe"
+  },
+  "climate_33.63_10.79": {
+    "precip_3m_mm": 0.8,
+    "et0_3m_mm": 3.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.765,
+    "drought_level": "severe"
+  },
+  "climate_33.34_10.57": {
+    "precip_3m_mm": 0.7,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.812,
+    "drought_level": "severe"
+  },
+  "climate_33.21_10.51": {
+    "precip_3m_mm": 0.5,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.864,
+    "drought_level": "severe"
+  },
+  "climate_33.46_10.64": {
+    "precip_3m_mm": 0.8,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.793,
+    "drought_level": "severe"
+  },
+  "climate_34.28_9.02": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.939,
+    "drought_level": "severe"
+  },
+  "climate_34.42_8.86": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.2,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.895,
+    "drought_level": "severe"
+  },
+  "climate_34.45_8.73": {
+    "precip_3m_mm": 0.3,
+    "et0_3m_mm": 3.4,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.9,
+    "drought_level": "severe"
+  },
+  "climate_34.23_8.91": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.7,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.949,
+    "drought_level": "severe"
+  },
+  "climate_33.81_9.18": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.949,
+    "drought_level": "severe"
+  },
+  "climate_33.72_9.12": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.949,
+    "drought_level": "severe"
+  },
+  "climate_33.91_8.87": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.958,
+    "drought_level": "severe"
+  },
+  "climate_33.90_8.84": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.969,
+    "drought_level": "severe"
+  },
+  "climate_33.67_9.20": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 3.8,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.947,
+    "drought_level": "severe"
+  },
+  "climate_34.18_7.94": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 3.9,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.965,
+    "drought_level": "severe"
+  },
+  "climate_33.83_7.97": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.3,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.98,
+    "drought_level": "severe"
+  },
+  "climate_34.03_7.83": {
+    "precip_3m_mm": 0.2,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.961,
+    "drought_level": "severe"
+  },
+  "climate_34.01_7.90": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.0,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.969,
+    "drought_level": "severe"
+  },
+  "climate_33.71_7.98": {
+    "precip_3m_mm": 0.1,
+    "et0_3m_mm": 4.4,
+    "soil_moisture": NaN,
+    "water_stress_index": 0.981,
+    "drought_level": "severe"
+  }
+}

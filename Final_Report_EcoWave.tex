@@ -1,0 +1,134 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{enumitem}
+
+\geometry{margin=2.5cm}
+\definecolor{primary}{RGB}{0, 102, 204}
+\definecolor{secondary}{RGB}{0, 153, 76}
+
+\titleformat{\section}{\Large\bfseries\color{primary}}{\thesection.}{1em}{}
+\titleformat{\subsection}{\large\bfseries\color{secondary}}{\thesubsection.}{1em}{}
+
+\title{
+    \vspace{-2cm}
+    \textbf{\Huge AquaWatch Tunisia} \\ \vspace{0.3cm}
+    \textbf{\Large Making The Invisible Visible from Space} \\ \vspace{0.2cm}
+    \large EcoWave 2024 Hackathon - Final Technical Report
+}
+\author{\textbf{Team:} 5alsouni fi flousi \\ \textbf{Members:} Oussema Zghal \& Oussema Gares}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This report outlines the \textbf{AquaWatch Tunisia} project, aimed at tackling the invisible yet critical challenge of underground water depletion caused by illegal agricultural boreholes. By combining ESA Copernicus satellite data, Deep Learning (YOLOv5), classical Machine Learning (Random Forest) and a highly capable Conversational AI agent (Groq RAG), we deliver a fast, scalable, and humanitarian solution perfectly aligned with United Nations Sustainable Development Goals.
+\end{abstract}
+
+\vspace{1cm}
+\tableofcontents
+\newpage
+
+\section{Executive Summary: The Invisible Challenge}
+Tunisia is currently facing unprecedented levels of \textbf{water scarcity}, severely depleting underground aquifers. The core of this invisible challenge is the proliferation of \textbf{illegal agricultural boreholes (wells)}. Traditional manual inspections are physically impossible and financially draining for the state.
+
+\textbf{Our Solution:} \textit{AquaWatch Tunisia} is a highly scalable, data-driven SaaS platform that utilizes satellite Earth Observation, Computer Vision, and Generative AI to \textbf{automatically detect and monitor illegal water wells} in real-time, bringing invisible underground resource theft to light.
+
+\subsection{Alignment with UN Sustainable Development Goals (SDGs)}
+Our solution is strongly aligned with:
+\begin{itemize}[label=$\bullet$]
+    \item \textbf{SDG 6 (Clean Water \& Sanitation):} Regulating unregulated pumping to preserve groundwater aquifers.
+    \item \textbf{SDG 2 (Zero Hunger):} Securing water access for legitimate food production and preventing desertification.
+    \item \textbf{SDG 13 (Climate Action):} Monitoring the environmental impact of non-sustainable irrigation in arid zones.
+    \item \textbf{SDG 10 \& 11 (Reduced Inequalities \& Sustainable Cities):} Ensuring fair distribution of state water resources to underserved rural communities rather than illegal mega-farms.
+\end{itemize}
+
+\section{Technical Architecture \& System Design}
+To build a functional, clear, and scalable solution, we engineered a hybrid architecture combining Space Tech, Artificial Intelligence, and Big Data processing.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{system/system_architecture.png}
+    \caption{High-Level Architecture of AquaWatch Tunisia}
+\end{figure}
+
+\subsection{Space Tech \& Data Acquisition}
+Our platform ingests multiple Earth Observation and spatial datasets:
+\begin{itemize}
+    \item \textbf{Copernicus (ESA) Sentinel-2:} Multispectral imaging allows us to compute the \textbf{NDVI} (Normalized Difference Vegetation Index) to detect abnormal green spots indicating unexpected irrigation in arid zones.
+    \item \textbf{Thermal \& Climate Indices:} Utilizing satellite-derived Water Stress tools to identify hydrological droughts.
+    \item \textbf{OpenStreetMap (OSM) APIs \& GNSS:} We cross-reference our spatial findings with official ground truth datasets to isolate anomalies (unregistered boreholes).
+\end{itemize}
+
+\subsection{The Hybrid Artificial Intelligence Engine}
+We developed a multi-layered detection pipeline to prevent false positives:
+\begin{enumerate}
+    \item \textbf{Computer Vision (YOLOv5):} A CNN model trained to identify distinct rectangular blue shapes in isolated zones, heavily correlating with \textbf{Solar Panels} powering off-grid illegal water pumps.
+    \item \textbf{Predictive Machine Learning (Random Forest Regressor):} The backend algorithm feeds the \textit{Solar Probability}, the \textit{NDVI Anomaly}, and the \textit{Water Stress Index} into a proprietary \texttt{scikit-learn} Decision Tree structure (100 estimators).
+    \item \textbf{Outcome:} A calculated \textbf{Global Risk Score (0\% to 100\%)} automatically flags a location as 'Legal', 'Moderate Risk', or 'Critical Illegal Extraction'.
+\end{enumerate}
+
+\section{Product Demonstration \& Interactive Dashboards}
+\subsection{The Analytical Dashboard}
+Our web platform is built securely on \textbf{Python (Flask)} and \textbf{React.js + Vite} for maximum speed.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\textwidth]{system/page1_demo.png}
+    \caption{Main Analytics Dashboard}
+\end{figure}
+
+The dashboard translates complex satellite data into clear insights. It features dynamically filtered Key Performance Indicators (KPIs), charts tracking the volume of extracted water ($m^3/day$), and real-time breakdowns of detection risks by governorate.
+
+\subsection{Interactive Satellite Heatmap}
+We engineered an interactive GIS visualization map using \texttt{Leaflet} layered with ESRI Satellite imagery.
+\begin{itemize}
+    \item \textbf{Green Clusters:} Legally declared OSM wells.
+    \item \textbf{Red Heatmaps:} Suspected illegal wells scaling dynamically with the risk score.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{system/page2_demo.png}
+    \caption{Real-Time Interactive Satellite Ground Map}
+\end{figure}
+
+Clicking on any red zone displays a detailed contextual popup, pulling localized weather data, exact geo-coordinates, and the complete mathematical breakdown of the AI Risk Score.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{system/demo (details puits).png}
+    \caption{Detailed Analytics Popup for a Critical Well}
+\end{figure}
+
+\section{The "AquaBot": RAG-Powered AI Assistant}
+To make our technology absolutely accessible to non-technical government officials or environmental agencies, we integrated an expert AI Assistant straight into the platform dashboard.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{system/Rag_reponse_image.png}
+    \caption{AquaBot Interface utilizing Live RAG}
+\end{figure}
+
+Powered by the \textbf{Groq API LPU Processor (Llama-3.3-70B-Versatile)}, AquaBot utilizes \textbf{RAG (Retrieval-Augmented Generation)}.
+Unlike standard chatbots, our Python backend silently fetches the live satellite statistics, the number of current threats, and injects them straight into the model prompt. This allows users to ask highly specific questions (ex: \textit{"What does the NDVI index mean for Sidi Bouzid today?"}) and receive immediate, factual, and hallucination-free answers.
+
+\section{Impact \& Scalability}
+AquaWatch Tunisia hits all hackathon evaluation criteria:
+\begin{itemize}[label=$\bullet$]
+    \item \textbf{Clear \& Useful:} Transforms raw Earth Space Data into an actionable "Arrest/Check List" for agricultural inspectors.
+    \item \textbf{Scalable Ecosystem:} Using asynchronous micro-threads with memory caching, we can scan the entirety of North Africa.
+    \item \textbf{Data-Driven Justice:} Empowers rural communities by penalizing illegal mega-farms draining shared aquifers, securing long-term water rights for all.
+\end{itemize}
+
+\end{document}
